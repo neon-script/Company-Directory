@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom tokens */
+:root {
+  --brand: #1565c0;
+}
+
+/* optional helper for the app background */
+.app-bg {
+  background-color: theme('colors.gray.100');
+}
+
+/* you may add more custom styles here */
